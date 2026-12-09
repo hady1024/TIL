@@ -19,3 +19,4 @@ while True:
 print(len(nums))
 
 
+# 다시 해보기
