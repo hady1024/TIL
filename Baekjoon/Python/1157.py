@@ -12,4 +12,3 @@ if cnt.count(max_count) > 1:
 else:
     print(word_list[cnt.index(max_count)])
     
-# 다시 해보기
