@@ -25,3 +25,4 @@ for i in range(n):
             ans[1] += 1
 print(*ans)
 
+# 다시 해보기
