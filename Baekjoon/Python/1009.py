@@ -21,4 +21,3 @@ for _ in range(T):
         else:
             print((a**b) % 10 % 10 % 10)
             
-# 다시 해보기
